@@ -1,0 +1,22 @@
+```gitignore
+# Dados de persistência do Gitea (volumes, repositórios, logs)
+data/
+
+# Logs gerais
+*.log
+
+# Dependências Node.js (se aplicável, embora não estejam na raiz)
+node_modules/
+
+# Arquivos temporários do sistema
+*.tmp
+*.swp
+*.bak
+
+# Arquivos de configuração locais (e.g., .env se criado)
+.env
+.env.local
+
+# Cache do Docker (opcional, mas evita commits acidentais)
+.dockerignore
+```
